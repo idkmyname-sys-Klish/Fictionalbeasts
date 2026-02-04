@@ -2,7 +2,7 @@ body {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
-    background-color: #c7e9c0;
+    background-color: #98c7ff;
     font-family: "Cambria Math";
     text-align: center;
 }
@@ -11,7 +11,7 @@ header {
     display: flex;
     text-align: center;
     height: 25vh;
-    background-color: #74c476;
+    background-color: #6b6eff;
     justify-content: center;
     align-items: center;
 }
@@ -27,7 +27,7 @@ nav {
     display: flex;
     justify-content: space-around;
     align-items: center;
-    background-color: #005a32;
+    background-color: #1100d0;
 }
 
 nav ul {
